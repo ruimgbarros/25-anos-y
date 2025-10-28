@@ -1,0 +1,5 @@
+requests
+python-dotenv
+tqdm
+pdf2image
+Pillow

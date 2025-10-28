@@ -1,0 +1,21 @@
+# Dados sensíveis
+.env
+
+# PDFs recolhidos
+pdfs/
+pdfs_test/
+*.pdf
+
+# Extracted text and data
+data/
+data/extracted_text/
+data/extraction_*.csv
+
+# Logs
+log_download_*.csv
+
+# R
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
